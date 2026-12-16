@@ -1,0 +1,6 @@
+# shellcheck config for the toolkit.
+# SC1091: we source helper files by runtime path (lib/common.sh etc.); shellcheck
+#         can't always resolve them, and that's fine — `make lint` passes -x anyway.
+disable=SC1091
+# we deliberately rely on word-splitting for flag arrays built up conditionally
+external-sources=true

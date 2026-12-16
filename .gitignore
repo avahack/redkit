@@ -1,0 +1,21 @@
+# scan results — these hold target data, extracted secrets and creds; never commit them
+output/
+
+# local config (may contain API keys, scope defaults)
+.pentestrc
+
+# python caches
+__pycache__/
+*.py[cod]
+
+# test / tooling artifacts
+.pytest_cache/
+.ruff_cache/
+
+# editor noise
+*.swp
+*~
+.DS_Store
+
+# engagement scope files (contain target IPs/hosts — never commit)
+*.scope
