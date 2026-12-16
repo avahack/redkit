@@ -108,3 +108,12 @@ sudo ./web/install.sh            # or install tools for one module
 ./pentest.sh doctor              # check tool availability
 make check                       # run shellcheck, py_compile/ruff, and pytest
 ```
+
+## Contributing
+
+Contributions are welcome. If you spot a bug, have a false positive to tighten up, or want to add a new check, fingerprint, or module improvement, feel free to open an issue or send a pull request.
+
+A few helpful things when putting together a PR:
+- Keep module scripts self-contained and fail gracefully when optional external tools are missing.
+- Route new findings through the existing severity helpers and tags in `lib/common.sh` / `lib/owasp_map.py`.
+- Run `make check` before pushing so shellcheck, Python checks, and tests stay green.
